@@ -1,3 +1,3 @@
 [[investissement]]
-** [[BRICKX]]
-** [[la fabrique foncière]]
+* [[BRICKX]]
+* [[stoneraise]]
